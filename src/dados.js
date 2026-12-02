@@ -1,6 +1,3 @@
-// Todo o conteúdo da página fica aqui. Para mudar um texto, edite este arquivo.
-// IMPORTANTE: troque tudo que estiver marcado com "TROCAR" antes de publicar.
-
 export const pessoa = {
   nome: 'Cauã de Oliveira Lima',
   primeiroNome: 'Cauã',
@@ -98,8 +95,7 @@ export const habilidades = [
   },
 ]
 
-// TROCAR: coloque o link real do GitHub (codigo) e, se existir, o link online.
-// Se um projeto não tiver versão online, deixe online: '' que o botão some.
+
 export const projetos = [
   {
     id: 'achados-perdidos',
@@ -109,8 +105,8 @@ export const projetos = [
     imagem: '/projeto-achados-perdidos.svg',
     alt: 'Ilustração de uma caixa de achados e perdidos com um caderno e uma garrafa, e uma lupa ao lado',
     tecnologias: ['HTML', 'CSS', 'JavaScript'],
-    codigo: 'https://github.com/cauacode/achados-ifrn.git', // TROCAR
-    online: '', // TROCAR (ou deixe vazio)
+    codigo: 'https://github.com/cauacode/achados-ifrn.git', 
+    online: '', 
   },
   {
     id: 'otica-support',
@@ -120,8 +116,8 @@ export const projetos = [
     imagem: '/projeto-otica-support.svg',
     alt: 'Ilustração de um óculos de grau, uma etiqueta de preço e um calendário de agendamentos',
     tecnologias: ['HTML', 'CSS', 'JavaScript', 'Python'],
-    codigo: 'https://github.com/Limalls/Otica_Support_Front.git', // TROCAR
-    online: '', // TROCAR (ou deixe vazio)
+    codigo: 'https://github.com/Limalls/Otica_Support_Front.git', 
+    online: '', 
   },
   {
     id: 'helptech',
@@ -169,24 +165,19 @@ export const trajetoria = [
   },
 ]
 
-// TROCAR: use apenas e-mail e perfis profissionais (nada de telefone ou endereço).
+
 export const contatos = [
-  {
-    id: 'email',
-    rotulo: 'E-mail',
-    href: 'contratacao.cauanzinho@gmail.com', // TROCAR
-    principal: true,
-  },
+
   {
     id: 'linkedin',
     rotulo: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/SEU-PERFIL', // TROCAR
+    href: 'https://www.linkedin.com/in/SEU-PERFIL', 
     principal: false,
   },
   {
     id: 'github',
     rotulo: 'GitHub',
-    href: 'https://github.com/cauacode', // TROCAR
+    href: 'https://github.com/cauacode', 
     principal: false,
   },
 ]

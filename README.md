@@ -3,7 +3,7 @@
 Página profissional feita com **React + Vite** (JavaScript) e CSS puro.
 
 - **Página publicada (Vercel):** https://landing-page-profissional-rho.vercel.app
-- **Print da página:** [Tela inicial do projeto](public/ilustracao-inicio.svg)
+- **Print da página:** [Tela inicial do projeto](public/image.png)
 
 ## Como rodar no computador
 
