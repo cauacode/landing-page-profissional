@@ -2,8 +2,8 @@
 
 Página profissional feita com **React + Vite** (JavaScript) e CSS puro.
 
-- **Página publicada (Vercel):** COLE_AQUI_O_LINK_DA_VERCEL
-- **Print da página:** coloque aqui a imagem (ex.: `![Print da página](print.png)`)
+- **Página publicada (Vercel):** https://landing-page-profissional-rho.vercel.app
+- **Print da página:** [Tela inicial do projeto](public/ilustracao-inicio.svg)
 
 ## Como rodar no computador
 
